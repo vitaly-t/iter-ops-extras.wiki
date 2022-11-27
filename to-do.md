@@ -6,3 +6,5 @@ These operators might be worth adding to the main library:
 
 P.S. I had to revert async callback, because `map` returns Promise, which `spread` cannot handle, and I cannot use `wait` there, because it throws in sync pipeline.
 
+Perhaps it would be a good idea to add sync `wait` to just pass-through.
+
